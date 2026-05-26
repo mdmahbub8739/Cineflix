@@ -133,7 +133,7 @@
   // ── Default fallback chain (Aurora first, Nebula second) ───────────────────
   function defaultChain() {
     return [
-      { name: 'Lumen',    kind: 'peachify', opts: { dub: 'English' } },
+      { name: 'Lumen',    kind: 'peachify', opts: { dub: 'Hindi' } },
       { name: 'Aurora',   kind: 'aurora',   opts: {} },
       { name: 'Nebula',   kind: 'nebula',   opts: {} },
       { name: 'Eclipse',  kind: 'peachify', opts: {} },
